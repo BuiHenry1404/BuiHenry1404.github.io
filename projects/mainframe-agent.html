@@ -3,9 +3,9 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>xMainframe — a multi-agent system for mainframe reverse engineering · Bùi Henry</title>
+<title>A multi-agent system for mainframe reverse engineering · Bùi Henry</title>
 <meta name="description" content="ANTLR4 parsers and an AST feed a coordinator and two agents that explain COBOL at function, file and project level, backed by a Neo4j knowledge graph, pgvector and MCP tools. Hallucinations fell from ~50% to ~20%.">
-<meta property="og:title" content="xMainframe — a multi-agent system for mainframe reverse engineering · Bùi Henry">
+<meta property="og:title" content="A multi-agent system for mainframe reverse engineering · Bùi Henry">
 <meta property="og:description" content="ANTLR4 parsers and an AST feed a coordinator and two agents that explain COBOL at function, file and project level, backed by a Neo4j knowledge graph, pgvector and MCP tools. Hallucinations fell from ~50% to ~20%.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://buihenry1404.github.io/projects/mainframe-agent.html">
@@ -32,8 +32,8 @@
 </nav>
 
 <article class="wrap article">
-  <h1>xMainframe: a multi-agent system for mainframe reverse engineering</h1>
-  <div class="article__meta">Legacy PGM – xMainframe · FPT Software · Nov 2025 – Apr 2026</div>
+  <h1>A multi-agent system for mainframe reverse engineering</h1>
+  <div class="article__meta">FPT Software · Nov 2025 – Apr 2026</div>
 
 <p class="lead">
     A multi-agent system that reverse-engineers legacy mainframe code (COBOL, JCL, CopyBook) and
@@ -71,7 +71,7 @@
     would leave gaps, and gaps are exactly where an agent starts inventing.
   </p>
   <p>
-    I had already optimized these parsers on <strong>Mainframe Studio</strong> (Aug 2024 – Aug
+    I had already optimized these parsers on an earlier mainframe tooling project (Aug 2024 – Aug
     2025), cutting parse time for a large codebase from <strong>1h30 to 45 minutes</strong> by
     simplifying grammar rules, running large codebases on Java and the Python parser on a C++
     runtime.
@@ -122,7 +122,7 @@
     <tr><td>Field offset errors</td><td>CopyBook record layouts</td><td>0</td></tr>
     <tr><td>Repeated code lookups</td><td>Before vs. after the knowledge graph</td><td>~75% fewer</td></tr>
     <tr><td>Flow diagram accuracy</td><td>Generated diagrams vs. real program flow</td><td>70–80%</td></tr>
-    <tr><td>Parse time, large codebase</td><td>Before vs. after parser optimization (Mainframe Studio)</td><td>1h30 → 45 min</td></tr>
+    <tr><td>Parse time, large codebase</td><td>Before vs. after parser optimization (earlier project)</td><td>1h30 → 45 min</td></tr>
   </table>
   <p>
     The system was used by 5–6 engineers on the project. The team had five people; I built the

@@ -3,9 +3,9 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>xMainframe — hệ multi-agent reverse engineering code mainframe · Bùi Henry</title>
+<title>Hệ multi-agent reverse engineering code mainframe · Bùi Henry</title>
 <meta name="description" content="Parser ANTLR4 và AST cung cấp dữ liệu cho một Coordinator và hai agent giải thích COBOL theo 3 cấp function, file, project, dựa trên knowledge graph Neo4j, pgvector và MCP tool. Hallucination giảm từ ~50% xuống ~20%.">
-<meta property="og:title" content="xMainframe — hệ multi-agent reverse engineering code mainframe · Bùi Henry">
+<meta property="og:title" content="Hệ multi-agent reverse engineering code mainframe · Bùi Henry">
 <meta property="og:description" content="Parser ANTLR4 và AST cung cấp dữ liệu cho một Coordinator và hai agent giải thích COBOL theo 3 cấp function, file, project, dựa trên knowledge graph Neo4j, pgvector và MCP tool. Hallucination giảm từ ~50% xuống ~20%.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://buihenry1404.github.io/vi/projects/mainframe-agent.html">
@@ -32,8 +32,8 @@
 </nav>
 
 <article class="wrap article">
-  <h1>xMainframe: hệ multi-agent reverse engineering code mainframe</h1>
-  <div class="article__meta">Legacy PGM – xMainframe · FPT Software · 11/2025 – 04/2026</div>
+  <h1>Hệ multi-agent reverse engineering code mainframe</h1>
+  <div class="article__meta">FPT Software · 11/2025 – 04/2026</div>
 
   <p class="lead">
     Hệ multi-agent dùng để reverse engineering code mainframe cũ (COBOL, JCL, CopyBook) và giải thích
@@ -70,7 +70,7 @@
     bịa.
   </p>
   <p>
-    Trước đó, ở <strong>Mainframe Studio</strong> (08/2024 – 08/2025), tôi đã tối ưu bộ parser này,
+    Trước đó, ở một dự án công cụ mainframe trước đó (08/2024 – 08/2025), tôi đã tối ưu bộ parser này,
     giảm thời gian parse một codebase lớn từ <strong>1 giờ 30 xuống 45 phút</strong>, nhờ tinh gọn
     rule grammar, chạy codebase lớn bằng Java và chạy parser Python trên runtime C++.
   </p>
@@ -119,7 +119,7 @@
     <tr><td>Lỗi vị trí trường</td><td>Bố cục bản ghi CopyBook</td><td>0</td></tr>
     <tr><td>Số lần tra lại code</td><td>Trước và sau khi có knowledge graph</td><td>giảm ~75%</td></tr>
     <tr><td>Độ đúng của sơ đồ luồng</td><td>Sơ đồ sinh ra so với luồng chạy thật</td><td>70–80%</td></tr>
-    <tr><td>Thời gian parse codebase lớn</td><td>Trước và sau khi tối ưu parser (Mainframe Studio)</td><td>1 giờ 30 → 45 phút</td></tr>
+    <tr><td>Thời gian parse codebase lớn</td><td>Trước và sau khi tối ưu parser (dự án trước)</td><td>1 giờ 30 → 45 phút</td></tr>
   </table>
   <p>
     Hệ thống được 5–6 kỹ sư trong dự án sử dụng. Nhóm có năm người; tôi xây pipeline agent, bộ parser,
