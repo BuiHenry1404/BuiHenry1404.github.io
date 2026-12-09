@@ -4,9 +4,9 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Hệ multi-agent reverse engineering code mainframe · Bùi Henry</title>
-<meta name="description" content="Parser ANTLR4 và AST cung cấp dữ liệu cho một Coordinator và hai agent giải thích COBOL theo 3 cấp function, file, project, dựa trên knowledge graph Neo4j, pgvector và MCP tool. Hallucination giảm từ ~50% xuống ~20%.">
+<meta name="description" content="Parser ANTLR4 và AST cung cấp dữ liệu cho một Coordinator và hai agent giải thích COBOL theo 3 cấp function, file, project, dựa trên knowledge graph Neo4j, pgvector và MCP tool. Hallucination giảm từ 50% xuống 20%.">
 <meta property="og:title" content="Hệ multi-agent reverse engineering code mainframe · Bùi Henry">
-<meta property="og:description" content="Parser ANTLR4 và AST cung cấp dữ liệu cho một Coordinator và hai agent giải thích COBOL theo 3 cấp function, file, project, dựa trên knowledge graph Neo4j, pgvector và MCP tool. Hallucination giảm từ ~50% xuống ~20%.">
+<meta property="og:description" content="Parser ANTLR4 và AST cung cấp dữ liệu cho một Coordinator và hai agent giải thích COBOL theo 3 cấp function, file, project, dựa trên knowledge graph Neo4j, pgvector và MCP tool. Hallucination giảm từ 50% xuống 20%.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://buihenry1404.github.io/vi/projects/mainframe-agent.html">
 <meta property="og:image" content="https://buihenry1404.github.io/assets/henry.jpg">
@@ -90,7 +90,7 @@
 
   <h3>3. Tri thức: đồ thị, vector và RAG</h3>
   <ul>
-    <li><strong>Knowledge graph Neo4j</strong> dựng từ AST: program, copybook, job và quan hệ giữa chúng. Agent lần phụ thuộc trên đồ thị thay vì đọc code thô, nhờ đó số lần tra lại code giảm <strong>~75%</strong> và đỡ tốn token.</li>
+    <li><strong>Knowledge graph Neo4j</strong> dựng từ AST: program, copybook, job và quan hệ giữa chúng. Agent lần phụ thuộc trên đồ thị thay vì đọc code thô, nhờ đó số lần tra lại code giảm <strong>75%</strong> và đỡ tốn token.</li>
     <li><strong>pgvector</strong> lưu embedding của code đã parse, để tìm đúng đoạn code theo nghĩa khi câu hỏi không nêu tên chương trình hay biến.</li>
     <li><strong>RAG</strong> trên copybook, JCL và DB schema, với các chunk cắt theo ranh giới SECTION và PARAGRAPH để mỗi chunk luôn là một khối logic trọn vẹn.</li>
   </ul>
@@ -108,16 +108,16 @@
     <strong>logic code</strong> có được mô tả đúng không, mỗi <strong>function</strong> và
     <strong>paragraph</strong> có được giải thích đúng việc nó thật sự làm không, và
     <strong>luồng xử lý</strong> có khớp với chương trình không. Tỷ lệ câu trả lời sai ở bất kỳ điểm nào
-    trong số này giảm từ <strong>~50% xuống ~20%</strong>.
+    trong số này giảm từ <strong>50% xuống 20%</strong>.
   </p>
 
   <h2>Kết quả</h2>
   <table class="res">
     <tr><th>Chỉ số</th><th>Cách đo</th><th>Kết quả</th></tr>
-    <tr><td>Hallucination</td><td>Bộ câu hỏi benchmark trên AWS CardDemo, chấm bằng LLM-as-a-judge (logic code, function, paragraph, luồng xử lý)</td><td>~50% → ~20%</td></tr>
+    <tr><td>Hallucination</td><td>Bộ câu hỏi benchmark trên AWS CardDemo, chấm bằng LLM-as-a-judge (logic code, function, paragraph, luồng xử lý)</td><td>50% → 20%</td></tr>
     <tr><td>Số file parse được</td><td>Bộ tham chiếu 32 COBOL / 16 JCL + ~3 triệu dòng nội bộ</td><td>100%</td></tr>
     <tr><td>Lỗi vị trí trường</td><td>Bố cục bản ghi CopyBook</td><td>0</td></tr>
-    <tr><td>Số lần tra lại code</td><td>Trước và sau khi có knowledge graph</td><td>giảm ~75%</td></tr>
+    <tr><td>Số lần tra lại code</td><td>Trước và sau khi có knowledge graph</td><td>giảm 75%</td></tr>
     <tr><td>Độ đúng của sơ đồ luồng</td><td>Sơ đồ sinh ra so với luồng chạy thật</td><td>70–80%</td></tr>
     <tr><td>Thời gian parse codebase lớn</td><td>Trước và sau khi tối ưu parser (dự án trước)</td><td>1 giờ 30 → 45 phút</td></tr>
   </table>
