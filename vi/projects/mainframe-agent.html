@@ -70,8 +70,9 @@
     bịa.
   </p>
   <p>
-    Trước đó, ở một dự án công cụ mainframe trước đó (08/2024 – 08/2025), tôi đã tối ưu bộ parser này,
-    giảm thời gian parse một codebase lớn từ <strong>1 giờ 30 xuống 45 phút</strong>, nhờ tinh gọn
+    Hệ thống này phát triển từ một <strong>công cụ dùng LLM</strong> trước đó (08/2024 – 08/2025), sinh tài liệu
+    giải thích từng chương trình COBOL từ cấu trúc code mà parser trích ra. Đó là phiên bản đầu tiên của
+    hệ multi-agent. Ở công cụ đó, tôi cũng đã tối ưu bộ parser, giảm thời gian parse một codebase lớn từ <strong>1 giờ 30 xuống 45 phút</strong>, nhờ tinh gọn
     rule grammar, chạy codebase lớn bằng Java và chạy parser Python trên runtime C++.
   </p>
 
@@ -119,7 +120,7 @@
     <tr><td>Lỗi vị trí trường</td><td>Bố cục bản ghi CopyBook</td><td>0</td></tr>
     <tr><td>Số lần tra lại code</td><td>Trước và sau khi có knowledge graph</td><td>giảm 75%</td></tr>
     <tr><td>Độ đúng của sơ đồ luồng</td><td>Sơ đồ sinh ra so với luồng chạy thật</td><td>70–80%</td></tr>
-    <tr><td>Thời gian parse codebase lớn</td><td>Trước và sau khi tối ưu parser (dự án trước)</td><td>1 giờ 30 → 45 phút</td></tr>
+    <tr><td>Thời gian parse codebase lớn</td><td>Trước và sau khi tối ưu parser (công cụ LLM trước đó)</td><td>1 giờ 30 → 45 phút</td></tr>
   </table>
   <p>
     Hệ thống được 5–6 kỹ sư trong dự án sử dụng. Nhóm có năm người; tôi xây pipeline agent, bộ parser,

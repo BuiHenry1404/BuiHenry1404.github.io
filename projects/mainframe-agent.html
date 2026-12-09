@@ -71,8 +71,10 @@
     would leave gaps, and gaps are exactly where an agent starts inventing.
   </p>
   <p>
-    I had already optimized these parsers on an earlier mainframe tooling project (Aug 2024 – Aug
-    2025), cutting parse time for a large codebase from <strong>1h30 to 45 minutes</strong> by
+    This system grew out of an earlier <strong>LLM-based tool</strong> (Aug 2024 – Aug 2025) that
+    generated documentation explaining each COBOL program from the program structure the parsers
+    extract. It was the first version of the multi-agent system. On that tool I also optimized the
+    parsers, cutting parse time for a large codebase from <strong>1h30 to 45 minutes</strong> by
     simplifying grammar rules, running large codebases on Java and the Python parser on a C++
     runtime.
   </p>
@@ -122,7 +124,7 @@
     <tr><td>Field offset errors</td><td>CopyBook record layouts</td><td>0</td></tr>
     <tr><td>Repeated code lookups</td><td>Before vs. after the knowledge graph</td><td>75% fewer</td></tr>
     <tr><td>Flow diagram accuracy</td><td>Generated diagrams vs. real program flow</td><td>70–80%</td></tr>
-    <tr><td>Parse time, large codebase</td><td>Before vs. after parser optimization (earlier project)</td><td>1h30 → 45 min</td></tr>
+    <tr><td>Parse time, large codebase</td><td>Before vs. after parser optimization (earlier LLM-based tool)</td><td>1h30 → 45 min</td></tr>
   </table>
   <p>
     The system was used by 5–6 engineers on the project. The team had five people; I built the
