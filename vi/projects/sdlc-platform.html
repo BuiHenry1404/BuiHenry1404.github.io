@@ -89,9 +89,8 @@
     <li><strong>Mỗi agent chạy trên client model của chính nó.</strong> Một lần chạy swarm mở một client cho mỗi deployment được gắn, và mỗi bước chạy trên model của agent đó thay vì model mặc định chung.</li>
     <li><strong>Một cấu hình, bốn tầng.</strong> Lựa chọn model được truyền xuyên Go CLI, ứng dụng desktop, web UI và orchestrator, nên chạy từ đâu cũng dùng đúng model.</li>
     <li><strong>Mỗi bước ghi lại model đã dùng</strong>, để so sánh chi phí và chất lượng theo từng agent.</li>
-    <li><strong>Cấu hình provider an toàn hơn.</strong> Credential Azure phải khai báo rõ (không tự lấy ngầm), cấu hình LLM không dùng chung giữa các tài khoản, và một override cũ không còn làm hỏng cả lần chạy.</li>
   </ul>
-  <p>Kết quả: <strong>chi phí LLM mỗi workflow giảm khoảng 45%</strong>.</p>
+  <p>Kết quả: <strong>chi phí LLM mỗi workflow giảm 45%</strong>.</p>
 
   <h2>Phần 3 — Azure DevOps service phía sau Digital Worker System</h2>
   <p>

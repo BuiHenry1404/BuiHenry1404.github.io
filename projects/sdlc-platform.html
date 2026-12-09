@@ -91,9 +91,8 @@
     <li><strong>Each agent runs on its own model client.</strong> A swarm run opens one client per pinned deployment, and every step runs on its agent's model instead of a shared default.</li>
     <li><strong>One setting, four layers.</strong> The model override is passed through the Go CLI, the desktop app, the web UI and the orchestrator, so the same choice holds wherever a run starts.</li>
     <li><strong>Every step records the model it used</strong>, so cost and quality can be compared per agent.</li>
-    <li><strong>Safer provider setup.</strong> Azure credentials must be set explicitly (no silent fallback), LLM settings are no longer shared between accounts, and a stale override no longer fails the whole run.</li>
   </ul>
-  <p>Result: <strong>LLM cost per workflow cut by about 45%</strong>.</p>
+  <p>Result: <strong>LLM cost per workflow cut by 45%</strong>.</p>
 
   <h2>Part 3 — The Azure DevOps service behind the Digital Worker System</h2>
   <p>
