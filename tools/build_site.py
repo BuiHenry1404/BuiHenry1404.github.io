@@ -252,7 +252,7 @@ def build_index(lang):
     <div class="btns">
       <a class="btn btn--primary" href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=buihenry1404@gmail.com&amp;su=Opportunity%20for%20B%C3%B9i%20Henry" target="_blank" rel="noopener">buihenry1404@gmail.com</a>
       <a class="btn btn--ghost" href="https://github.com/BuiHenry1404" rel="me">GitHub</a>
-      <a class="btn btn--ghost" href="https://www.linkedin.com/in/b%C3%B9i-henry-936290297/" rel="me">LinkedIn</a>
+      <a class="btn btn--ghost" href="https://www.linkedin.com/in/buihenry1404/" rel="me">LinkedIn</a>
     </div>
   </div>
 </section>'''
