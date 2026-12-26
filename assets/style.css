@@ -114,7 +114,7 @@ img { max-width: 100%; display: block; }
 }
 .hero__role {
   font-family: var(--mono); color: var(--accent); font-weight: 600;
-  font-size: clamp(.9rem, 2vw, 1.1rem); letter-spacing: .22em; text-transform: uppercase;
+  font-size: clamp(.9rem, 2vw, 1.1rem); letter-spacing: .1em; text-transform: uppercase;
   margin-bottom: var(--s3); text-shadow: 0 0 18px var(--accent-glow);
 }
 .hero__lede { color: var(--muted); max-width: 54ch; font-size: 1.05rem; margin: 0 0 var(--s3); }
@@ -129,6 +129,7 @@ img { max-width: 100%; display: block; }
   .hero__grid { grid-template-columns: 1fr; gap: var(--s3); }
   .hero__grid picture { order: -1; }
   .hero__photo { width: 118px; height: 118px; }
+  .hero__role { font-size: min(.9rem, 3.3vw); letter-spacing: .02em; white-space: nowrap; }
 }
 
 

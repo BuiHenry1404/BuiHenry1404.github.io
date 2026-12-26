@@ -94,7 +94,7 @@ IDX = {
  'en': dict(
    title='Bùi Henry — AI Engineer',
    desc='AI Engineer building LLM agents for real software-development problems: multi-agent orchestration, MCP tools, retrieval, human-in-the-loop and guardrails. Python, LangChain, LangGraph.',
-   role='AI ENGINEER',
+   role='AI ENGINEER | GENERATIVE AI &amp; AI AGENTS',
    lede='I build multi-agent systems with LangChain and LangGraph, for software teams (documentation, legacy COBOL code) and for business users (e-commerce sales analytics). I focus on agents that give correct answers, ask before they act, and that teams keep using.',
    cta1='See the work', cta2='Get in touch',
    stats=[('50→20%', 'hallucinations on a COBOL reverse-engineering system'),
@@ -130,7 +130,7 @@ IDX = {
  'vi': dict(
    title='Bùi Henry — AI Engineer',
    desc='AI Engineer xây dựng LLM agent cho bài toán thực tế trong phát triển phần mềm: điều phối đa agent, MCP tool, retrieval, human-in-the-loop và guardrail. Python, LangChain, LangGraph.',
-   role='AI ENGINEER',
+   role='AI ENGINEER | GENERATIVE AI &amp; AI AGENTS',
    lede='Tôi xây dựng hệ thống multi-agent bằng LangChain và LangGraph, phục vụ cả đội phát triển phần mềm (viết tài liệu, đọc hiểu code COBOL cũ) lẫn người dùng doanh nghiệp (phân tích doanh số thương mại điện tử). Tôi tập trung làm agent trả lời chính xác, xin xác nhận trước khi thực hiện, và được người dùng sử dụng lâu dài.',
    cta1='Xem dự án', cta2='Liên hệ',
    stats=[('50→20%', 'hallucination của hệ thống reverse engineering COBOL'),
